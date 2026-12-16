@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 
-- 🔭 I’m currently working on a Dynamic Twitch Bot
-- 😄 Pronouns: He / Them
+- 🔭 I’m currently working on: Nothing 
+- 😄 Pronouns: He / Any
 - 📫 How to reach me: Twitter (X) @DylanRLive / Instagram @DylanRLive / Email enquiries@dylanroyle.co.uk
 
 
